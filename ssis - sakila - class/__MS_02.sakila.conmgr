@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="__MS_02.sakila"
+  DTS:DTSID="{40787BF7-8BD3-4C48-8335-C1B282E723CF}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.\MS_02;Initial Catalog=sakila_02;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-{40787BF7-8BD3-4C48-8335-C1B282E723CF}__MS_02.sakila;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
